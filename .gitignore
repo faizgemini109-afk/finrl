@@ -147,3 +147,9 @@ papertrading_test.py
 alpaca_processor_test.py
 /finrl/config_private.py
 .history/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
